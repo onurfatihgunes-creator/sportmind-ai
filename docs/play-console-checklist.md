@@ -1,6 +1,6 @@
 # Play Console launch checklist — SportMind AI
 
-Package `com.onurfatihgunes.sportmindai` · versionName 1.0.0 · Expo SDK 54 / RN 0.81 · target SDK 36.
+Package `com.sportmind.ai` (changed 28 Nov 2026 to match the Play Console app; was `com.onurfatihgunes.sportmindai`) · versionName 1.0.0 · Expo SDK 54 / RN 0.81 · target SDK 36.
 
 This file is a checklist and a set of **proposed** answers. It submits nothing. Every form in Play
 Console is filled in and sent by a person. Items marked **OWNER** need a decision or an action that only

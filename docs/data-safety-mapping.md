@@ -4,7 +4,7 @@ Internal reference for filling out the Play Console "Data safety" form. Not user
 policy is `docs/privacy-policy.html`). **This file does not submit anything**: the form is filled in
 by a person in Play Console, and the live policy page is published separately.
 
-Package `com.onurfatihgunes.sportmindai`. Audited against commit `23d9e6c` (October 2026) with
+Package `com.sportmind.ai` (was `com.onurfatihgunes.sportmindai` until 28 Nov 2026). Audited against commit `23d9e6c` (October 2026) with
 `PURCHASES_ENABLED = false`, then **updated in November 2026 for Google AdMob** (`ADS_ENABLED = true`,
 `react-native-google-mobile-ads` 16.0.0): the earlier "no ads, nothing collected" answers no longer
 hold, and the rows below say what changed. Each row names the code or test that backs it and says how it can be
